@@ -1,6 +1,6 @@
 @Library('COMMON-CI') _
 
-simplepipe(
+simplepipeline(
     employname: 'Sai',
     company:    'IT Weapons',
     city:       'Hyderabad'
