@@ -1,4 +1,4 @@
-@library('COMMON-CI') _
+@Library('COMMON-CI') _
 
 simplepipe(
     employname: 'Sai',
