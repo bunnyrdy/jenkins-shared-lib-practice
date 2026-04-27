@@ -1,0 +1,7 @@
+@library('COMMON-CI') _
+
+simplepipe(
+    employname: 'Sai',
+    company:    'IT Weapons',
+    city:       'Hyderabad'
+)
