@@ -1,0 +1,8 @@
+@Library('COMMON_CI') _ 
+
+CIPipeline(
+  project: 'expense'
+  component: 'backend'
+  codetype: 'java'
+    
+)
